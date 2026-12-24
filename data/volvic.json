@@ -10,8 +10,28 @@
   },
   "checkedAt": "2026-12-24",
   "status": "treffer",
-  "summary": "Aldi Nord ist bis heute am günstigsten. Ab 28.12. haben Penny und Norma Volvic für 0,69 € je Flasche, knapp über der Grenze.",
+  "summary": "Lidl ist bis heute mit App am günstigsten. Ab 28.12. hat Norma Volvic mit App für 0,49 € je Flasche, das liegt unter der Grenze.",
   "offers": [
+    {
+      "store": "Lidl",
+      "pack": "Einzelflasche 0,49 €",
+      "value": 0.327,
+      "from": "2026-12-21",
+      "to": "2026-12-24",
+      "confirmed": true,
+      "note": "ohne App 0,59 €",
+      "app": true
+    },
+    {
+      "store": "Norma",
+      "pack": "Einzelflasche 0,49 €",
+      "value": 0.327,
+      "from": "2026-12-28",
+      "to": "2027-01-02",
+      "confirmed": true,
+      "note": "ohne App 0,69 €",
+      "app": true
+    },
     {
       "store": "Aldi Nord",
       "pack": "Einzelflasche 0,55 €",
@@ -19,15 +39,6 @@
       "from": "2026-12-21",
       "to": "2026-12-24",
       "confirmed": true
-    },
-    {
-      "store": "Lidl",
-      "pack": "Einzelflasche 0,59 €",
-      "value": 0.393,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
-      "confirmed": true,
-      "note": "mit Lidl-App 0,49 €"
     },
     {
       "store": "Kaufland",
@@ -53,15 +64,6 @@
       "from": "2026-12-28",
       "to": "2027-01-03",
       "confirmed": true
-    },
-    {
-      "store": "Norma",
-      "pack": "Einzelflasche 0,69 €",
-      "value": 0.46,
-      "from": "2026-12-28",
-      "to": "2027-01-02",
-      "confirmed": true,
-      "note": "mit Norma-App 0,49 €"
     }
   ],
   "sources": [
@@ -81,8 +83,8 @@
   "runs": [
     {
       "date": "2026-12-24",
-      "best": 0.367,
-      "store": "Aldi Nord"
+      "best": 0.327,
+      "store": "Lidl"
     }
   ],
   "markets": [

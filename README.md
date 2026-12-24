@@ -11,3 +11,5 @@ Das Repository ist öffentlich: keine Namen, Adressen oder Zugangsdaten ablegen.
 `photo.url` ist das Produktbild: ein https-Link direkt auf ein Bild oder eine Datei in `img/` (`img/name.webp`). `author` und `page` ergeben bei Open-Food-Facts-Fotos den Bildnachweis. Lädt ein Bild nicht, erscheint die Zeichnung.
 
 `markets` enthält je Markt den letzten bekannten Preis (`seen`: Herkunft und Datum). Die Seite zeigt ihn nur, wenn der Markt kein gültiges Angebot in `offers` hat.
+
+`app: true` kennzeichnet Preise, die nur mit der App des Händlers gelten. Sie zählen normal mit; der Preis ohne App steht in `note`.
