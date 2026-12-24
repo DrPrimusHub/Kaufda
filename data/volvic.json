@@ -10,18 +10,8 @@
   },
   "checkedAt": "2026-12-24",
   "status": "treffer",
-  "summary": "Lidl ist bis heute mit App am günstigsten. Ab 28.12. hat Norma Volvic mit App für 0,49 € je Flasche, das liegt unter der Grenze.",
+  "summary": "Norma hat Volvic ab 28.12. für 0,49 € je Flasche (0,327 € pro Liter), nur mit App. Penny liegt mit 0,46 € pro Liter knapp über der Grenze.",
   "offers": [
-    {
-      "store": "Lidl",
-      "pack": "Einzelflasche 0,49 €",
-      "value": 0.327,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
-      "confirmed": true,
-      "note": "ohne App 0,59 €",
-      "app": true
-    },
     {
       "store": "Norma",
       "pack": "Einzelflasche 0,49 €",
@@ -29,33 +19,8 @@
       "from": "2026-12-28",
       "to": "2027-01-02",
       "confirmed": true,
-      "note": "ohne App 0,69 €",
-      "app": true
-    },
-    {
-      "store": "Aldi Nord",
-      "pack": "Einzelflasche 0,55 €",
-      "value": 0.367,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
-      "confirmed": true
-    },
-    {
-      "store": "Kaufland",
-      "pack": "Einzelflasche 0,59 €",
-      "value": 0.393,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
-      "confirmed": true
-    },
-    {
-      "store": "REWE",
-      "pack": "6er-Pack 3,99 €",
-      "value": 0.443,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
-      "confirmed": true,
-      "note": "mit App 0,20 € Bonus"
+      "app": true,
+      "note": "ohne App 0,69 €"
     },
     {
       "store": "Penny",
@@ -68,23 +33,31 @@
   ],
   "sources": [
     {
-      "title": "kaufDA",
-      "url": "https://www.kaufda.de/Angebote/Volvic"
-    },
-    {
-      "title": "marktguru",
-      "url": "https://www.marktguru.de/b/volvic"
+      "title": "Aktionspreis, Norma",
+      "url": "https://www.aktionspreis.de/angebote/norma/volvic-wasser-1-5l"
     },
     {
       "title": "Aktionspreis",
       "url": "https://www.aktionspreis.de/angebote/volvic-1-5l"
+    },
+    {
+      "title": "kaufDA",
+      "url": "https://www.kaufda.de/Berlin/Angebote/Volvic"
+    },
+    {
+      "title": "meinprospekt",
+      "url": "https://www.meinprospekt.de/angebote/volvic"
+    },
+    {
+      "title": "marktguru",
+      "url": "https://www.marktguru.de/b/volvic"
     }
   ],
   "runs": [
     {
       "date": "2026-12-24",
       "best": 0.327,
-      "store": "Lidl"
+      "store": "Norma"
     }
   ],
   "markets": [
