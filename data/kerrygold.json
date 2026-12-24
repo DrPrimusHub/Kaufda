@@ -10,32 +10,16 @@
   },
   "checkedAt": "2026-12-24",
   "status": "treffer",
-  "summary": "REWE ist bis heute mit 0,99 € am günstigsten. Ab 28.12. hat Aldi Nord sie für 1,49 €.",
+  "summary": "Ab 28.12. hat Aldi Nord sie für 1,49 €. Weitere Angebote für die kommende Woche sind nicht belegt.",
   "offers": [
-    {
-      "store": "REWE",
-      "pack": "250 g für 0,99 €",
-      "value": 0.99,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
-      "confirmed": true
-    },
-    {
-      "store": "Penny",
-      "pack": "250 g für 0,99 €",
-      "value": 0.99,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
-      "confirmed": false,
-      "note": "Extra oder Butter, Sorte nicht genau genannt"
-    },
     {
       "store": "Aldi Nord",
       "pack": "250 g für 1,49 €",
       "value": 1.49,
       "from": "2026-12-28",
       "to": "2027-01-02",
-      "confirmed": true
+      "confirmed": true,
+      "note": "versch. Sorten, z. B. Butter Original oder extra Ungesalzen"
     }
   ],
   "sources": [
@@ -46,13 +30,17 @@
     {
       "title": "kaufDA",
       "url": "https://www.kaufda.de/Angebote/Kerrygold"
+    },
+    {
+      "title": "aktionspreis.de",
+      "url": "https://www.aktionspreis.de/angebote/aldi-nord/kerrygold-butter-250g"
     }
   ],
   "runs": [
     {
       "date": "2026-12-24",
-      "best": 0.99,
-      "store": "REWE"
+      "best": 1.49,
+      "store": "Aldi Nord"
     }
   ],
   "markets": [
