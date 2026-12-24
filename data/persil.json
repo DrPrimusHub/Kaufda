@@ -4,7 +4,7 @@
   "order": 3,
   "limit": 0.32,
   "unit": "pro Waschladung",
-  "schedule": "Sonntag, 12 Uhr",
+  "schedule": "Sonntag, 8 Uhr",
   "photo": {
     "url": "https://i.otto.de/i/otto/88c60fe9-3fa5-558e-8b39-088df03a89e8?h=1040&w=1102&sm=clamp&upscale=true&fmt=auto&qlt=40&unsharp=0,1,0.6,7"
   },
@@ -54,6 +54,31 @@
       "date": "2026-12-24",
       "best": 0.39,
       "store": "dm"
+    }
+  ],
+  "markets": [
+    {
+      "store": "REWE",
+      "pack": "16 WL für 4,99 €",
+      "value": 0.31,
+      "seen": "letzte Aktion bis 19.12.2026",
+      "url": "https://www.kaufda.de/Angebote/Persil-Megaperls"
+    },
+    {
+      "store": "Penny",
+      "pack": "Universal Megaperls für 4,99 €",
+      "value": 0.31,
+      "seen": "letzte Aktion bis 28.11.2026",
+      "note": "16 WL angenommen",
+      "url": "https://www.marktguru.de/b/persil"
+    },
+    {
+      "store": "Müller",
+      "pack": "Sensitive, 16 WL für 6,99 €",
+      "value": 0.44,
+      "seen": "Normalpreis Oktober 2026",
+      "note": "Aktion bis 10.10. für 4,99 €",
+      "url": "https://www.discounto.de/Angebot/PERSIL-Sensitive-Megapearls-16-WL-1-04-kg-9977564/"
     }
   ]
 }

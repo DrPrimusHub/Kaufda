@@ -21,11 +21,14 @@ h1{font-size:clamp(34px,6vw,52px);max-width:18ch}
 header p{margin-top:10px;max-width:62ch}
 nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:16px;max-width:1000px}
 nav:empty{display:none}
+.top{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}.top h1{flex:1 1 200px}
+#reload{font:600 16px/1 Barlow,system-ui,sans-serif;min-height:44px;padding:0 16px;border:0;border-radius:0;background:#1b1708;color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent}#reload:active{background:var(--tag)}#reload:disabled{opacity:.6}#reload:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#stand{font-size:15px;margin-top:2px}
 nav a{background:#1b1708;color:#fff;text-decoration:none;padding:9px 10px 10px;min-height:44px;font-size:14px;line-height:1.25;-webkit-tap-highlight-color:transparent}
 nav a.hit{background:var(--tag)}nav strong{display:block;font-size:28px;margin:2px 0}nav span{display:block}
 @media(max-width:640px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav a:last-child:nth-child(odd){grid-column:1/-1}header{padding:16px 0 18px}h1{font-size:30px;max-width:none}header p{margin-top:6px;font-size:15px}}
 </style>
-<header><div class="in"><h1 id="title">Angebote werden geladen</h1><p id="intro">Preise ohne Pfand, Standort Berlin.</p><nav id="nav" aria-label="Produkte"></nav></div></header>
+<header><div class="in"><div class="top"><h1 id="title">Angebote werden geladen</h1><button id="reload" type="button">Aktualisieren</button></div><p id="intro">Preise ohne Pfand, Standort Berlin.</p><p id="stand" role="status"></p><nav id="nav" aria-label="Produkte"></nav></div></header>
 <style>
 article{padding:clamp(28px,4vw,48px) 0;border-bottom:2px solid var(--line)}
 article .in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px clamp(24px,4vw,56px)}
@@ -50,6 +53,7 @@ h2{font-size:32px}
 .track::after{content:"";position:absolute;left:var(--l);top:-4px;bottom:-4px;border-left:3px dashed var(--red)}
 .row .sub{grid-column:1/-1;font-size:14px}
 .off{opacity:.55}.open i{background:repeating-linear-gradient(135deg,var(--bar) 0 5px,transparent 5px 10px)}
+.more{margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}.more h3{font-size:16px;margin:0 0 2px}.old i{background:var(--sub);opacity:.6}.old .pr{color:var(--sub)}
 .hist{margin-top:18px}.hist h3{font-size:16px;margin:0 0 6px}.hist svg{display:block;width:100%;height:110px}
 .src{margin-top:14px;font-size:14px;color:var(--sub)}.src a{display:inline-block;padding:6px 12px 6px 0}
 .up{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;padding:0 18px;background:#1b1708;color:#fff;font-weight:600;text-decoration:none;-webkit-tap-highlight-color:transparent}.up:active{background:var(--tag)}@media(prefers-color-scheme:dark){.up{background:#3d3300}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}@media(max-width:640px){.up{display:flex;justify-content:center}}
@@ -60,7 +64,7 @@ html{-webkit-text-size-adjust:100%}
 @media(max-width:374px){nav{gap:6px}nav a{padding:8px 7px;font-size:13px}nav strong{font-size:23px}}
 </style>
 <main id="list"><div class="in" id="empty">Einen Moment, die letzten Ergebnisse kommen gleich.</div></main>
-<footer><div class="in">Ein Tipp auf einen Balken öffnet die Prospektseite des Händlers bei kaufDA in einem neuen Fenster. Rote Balken liegen unter deiner Preisgrenze (gestrichelte Linie), schraffierte sind nicht bestätigt, blasse sind abgelaufen. Preise können je nach Filiale abweichen.</div></footer>
+<footer><div class="in">Ein Tipp auf einen Balken öffnet die Prospektseite des Händlers bei kaufDA in einem neuen Fenster. Rote Balken liegen unter deiner Preisgrenze (gestrichelte Linie), schraffierte sind nicht bestätigt, blasse sind abgelaufen. Graue Balken zeigen den letzten bekannten Preis. „Aktualisieren“ lädt die neuesten gespeicherten Preise, neue Prospekte werden sonntags geprüft. Preise können je nach Filiale abweichen.</div></footer>
 <script>{
 const $=i=>document.getElementById(i),
 esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),
@@ -95,13 +99,16 @@ function draw(){
  const t=day();let hits=0;const nav=[];
  const html=[...prods].sort((a,b)=>(a.order||9)-(b.order||9)).map(p=>{
   const ph=p.photo&&(/^img\/[\w-]+\.webp$/.test(p.photo.url)||/^https:\/\//.test(p.photo.url))?p.photo:null,lim=+p.limit,os=(Array.isArray(p.offers)?p.offers:[]).filter(o=>num(o.value)).map(o=>({...o,value:+o.value,s:state(o,t)})).sort((a,b)=>(a.s==='off')-(b.s==='off')||a.value-b.value),
-  best=os.find(o=>o.s!=='off'&&o.confirmed!==false),hit=best&&best.value<=lim,
-  max=Math.max(lim,...os.map(o=>o.value))*1.06,old=dt(p.checkedAt)&&(new Date(t)-new Date(p.checkedAt.slice(0,10)))/864e5>8;
+  key=x=>String(x).toLowerCase().replace(/[^a-zäöü]+/g,' ').trim(),live=new Set(os.filter(o=>o.s!=='off').map(o=>key(o.store))),
+  ms=(Array.isArray(p.markets)?p.markets:[]).filter(o=>num(o.value)&&!live.has(key(o.store))).map(o=>({...o,value:+o.value})).sort((a,b)=>a.value-b.value),
+  best=os.find(o=>o.s!=='off'&&o.confirmed!==false),show=best||ms[0],hit=best&&best.value<=lim,
+  max=Math.max(lim,...os.map(o=>o.value),...ms.map(o=>o.value))*1.06,old=dt(p.checkedAt)&&(new Date(t)-new Date(p.checkedAt.slice(0,10)))/864e5>8;
   if(hit)hits++;
-  nav.push(`<a class="${hit?'hit':''}" href="#${esc(p.id)}"><span>${esc(String(p.name).split(' ')[0])}</span><strong class="big">${best?eur(best.value):'–'}</strong><span>${best?esc(best.store)+'<br>'+esc(String(p.unit).replace('Waschladung','WL')):'kein Angebot'}</span></a>`);
-  return `<article id="${esc(p.id)}"><div class="in"><div><h2>${esc(p.name)}</h2><p class="sub">${esc(p.variant)}</p><div class="pic">${ph?`<img src="${esc(ph.url)}" alt="Foto: ${esc(p.name)}" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('nf');this.remove()">`:''}${art[p.id]||''}<div class="tag ${hit?'':'no'}">${best?`<span>${esc(best.store)}</span><strong class="big">${eur(best.value)}</strong><span>${esc(p.unit)}</span>`:`<strong class="big">–</strong><span>kein gültiges Angebot</span>`}</div></div>${ph&&/^https:\/\//.test(ph.page)?`<p class="cred">Foto: <a href="${esc(ph.page)}">${esc(ph.author)} / Open Food Facts</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de">CC BY-SA 3.0</a></p>`:''}<p class="sub">Geprüft am ${dt(p.checkedAt)||'–'} Nächste Prüfung: ${esc(p.schedule)}</p></div>
+  nav.push(`<a class="${hit?'hit':''}" href="#${esc(p.id)}"><span>${esc(String(p.name).split(' ')[0])}</span><strong class="big">${show?eur(show.value):'–'}</strong><span>${show?esc(show.store)+(best?'':', zuletzt')+'<br>'+esc(String(p.unit).replace('Waschladung','WL')):'kein Angebot'}</span></a>`);
+  return `<article id="${esc(p.id)}"><div class="in"><div><h2>${esc(p.name)}</h2><p class="sub">${esc(p.variant)}</p><div class="pic">${ph?`<img src="${esc(ph.url)}" alt="Foto: ${esc(p.name)}" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('nf');this.remove()">`:''}${art[p.id]||''}<div class="tag ${hit?'':'no'}">${show?`<span>${esc(show.store)}${best?'':', zuletzt'}</span><strong class="big">${eur(show.value)}</strong><span>${esc(p.unit)}</span>`:`<strong class="big">–</strong><span>kein gültiges Angebot</span>`}</div></div>${ph&&/^https:\/\//.test(ph.page)?`<p class="cred">Foto: <a href="${esc(ph.page)}">${esc(ph.author)} / Open Food Facts</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de">CC BY-SA 3.0</a></p>`:''}<p class="sub">Geprüft am ${dt(p.checkedAt)||'–'} Nächste Prüfung: ${esc(p.schedule)}</p></div>
   <div>${old?'<p class="warn">Diese Daten sind älter als eine Woche. Die letzte Prüfung hat nichts eingetragen.</p>':''}${p.status==='fehler'?'<p class="warn">Bei der letzten Prüfung waren Quellen nicht lesbar.</p>':''}<p class="sum">${esc(p.summary)}</p><p class="lim">Deine Grenze: ${eur(lim)} ${esc(p.unit)}</p>
   ${os.map(o=>{const [u,l]=shop(o,p);return `<a target="_blank" rel="noopener" href="${esc(u)}" class="row ${o.s==='off'?'off':''} ${o.confirmed===false?'open':o.value<=lim?'hit':''}" style="--l:${lim/max*100}%"><b>${esc(o.store)}</b><span class="pr">${eur(o.value)}</span><div class="track"><i style="width:${o.value/max*100}%"></i></div><span class="sub">${[o.pack,when(o,o.s),o.confirmed===false?'nicht bestätigt':'',o.note].filter(Boolean).map(esc).join(', ')} <u>${l}</u></span></a>`}).join('')}
+  ${ms.length?`<div class="more"><h3>Weitere Märkte ohne aktuelles Angebot</h3><p class="sub">Letzter bekannter Preis, kann inzwischen abweichen.</p>${ms.map(o=>{const [u,l]=shop(o,p);return `<a target="_blank" rel="noopener" href="${esc(u)}" class="row old" style="--l:${lim/max*100}%"><b>${esc(o.store)}</b><span class="pr">${eur(o.value)}</span><div class="track"><i style="width:${o.value/max*100}%"></i></div><span class="sub">${[o.pack,o.seen,o.note].filter(Boolean).map(esc).join(', ')} <u>${l}</u></span></a>`}).join('')}</div>`:''}
   <div class="hist">${hist(p.id,lim)}</div><p class="src">${(Array.isArray(p.sources)?p.sources:[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>`<a href="${esc(s.url)}">${esc(s.title)}</a>`).join('')}</p><a class="up" href="#top">↑ Nach oben</a></div></div></article>`}).join('');
  $('title').textContent=hits?`${hits} von ${prods.length} Produkten ${hits===1?'liegt':'liegen'} unter deiner Grenze`:'Gerade nichts unter deiner Grenze';
  $('list').innerHTML=html;$('nav').innerHTML=nav.join('')}
@@ -111,7 +118,9 @@ const ids=['volvic','gerolsteiner','persil','kerrygold','hmilch'];
 async function load(){
  const res=await Promise.all(ids.map(async id=>{try{const c=new AbortController,t=setTimeout(()=>c.abort(),10000),r=await fetch(`data/${id}.json?t=${Date.now()}`,{cache:'no-store',signal:c.signal});clearTimeout(t);return r.ok?{...await r.json(),id}:null}catch{return null}}));
  const ok=res.filter(Boolean);
- if(!ok.length)return fail('Die Ergebnisse laden gerade nicht. Prüfe die Internetverbindung und öffne die Seite neu.');
- prods=ok;runs=ok.flatMap(p=>(Array.isArray(p.runs)?p.runs:[]).map(r=>({...r,product:p.id})));draw()}
+ if(!ok.length){fail('Die Ergebnisse laden gerade nicht. Prüfe die Internetverbindung und tippe auf „Aktualisieren“.');return false}
+ prods=ok;runs=ok.flatMap(p=>(Array.isArray(p.runs)?p.runs:[]).map(r=>({...r,product:p.id})));draw();stand();return true}
+const btn=$('reload'),stand=()=>{const d=(prods||[]).map(p=>p.checkedAt).filter(dt).sort();if(d.length)$('stand').textContent=`Preise zuletzt geprüft am ${dt(d[d.length-1])} Seite geladen um ${new Date().toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})} Uhr.`};
+btn.addEventListener('click',async()=>{btn.disabled=true;btn.textContent='Lädt …';const ok=await load();btn.disabled=false;btn.textContent='Aktualisieren';if(ok===false)$('stand').textContent='Aktualisieren hat nicht geklappt. Prüfe die Internetverbindung.'});
 load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 }</script></body></html>

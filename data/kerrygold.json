@@ -4,7 +4,7 @@
   "order": 4,
   "limit": 1.49,
   "unit": "pro Packung",
-  "schedule": "Sonntag, 12 Uhr",
+  "schedule": "Sonntag, 8 Uhr",
   "photo": {
     "url": "img/kerrygold.webp"
   },
@@ -53,6 +53,45 @@
       "date": "2026-12-24",
       "best": 0.99,
       "store": "REWE"
+    }
+  ],
+  "markets": [
+    {
+      "store": "Lidl",
+      "pack": "250 g für 3,29 €",
+      "value": 3.29,
+      "seen": "Normalpreis Dezember 2026",
+      "note": "Aktion bis 19.12. für 0,99 €",
+      "url": "https://www.mydealz.de/deals/lidl-kerrygold-original-irische-butter-250-g-fur-099-eur-69-2890451"
+    },
+    {
+      "store": "Kaufland",
+      "pack": "250 g für 3,29 €",
+      "value": 3.29,
+      "seen": "Normalpreis laut Prospekt, Dezember 2026",
+      "note": "Aktion Anfang Dezember für 1,49 €",
+      "url": "https://www.prospektangebote.de/angebote/kerrygold"
+    },
+    {
+      "store": "E center",
+      "pack": "250 g für 3,39 €",
+      "value": 3.39,
+      "seen": "Regalpreis, Datum unbekannt",
+      "url": "https://www.supermarktcheck.de/product/25990-kerrygold-original-irische-butter"
+    },
+    {
+      "store": "REWE",
+      "pack": "250 g für 3,39 €",
+      "value": 3.39,
+      "seen": "Regalpreis, Datum unbekannt",
+      "url": "https://www.supermarktcheck.de/product/25990-kerrygold-original-irische-butter"
+    },
+    {
+      "store": "Aldi Nord",
+      "pack": "250 g für 3,39 €",
+      "value": 3.39,
+      "seen": "Regalpreis, Datum unbekannt",
+      "url": "https://www.supermarktcheck.de/product/25990-kerrygold-original-irische-butter"
     }
   ]
 }

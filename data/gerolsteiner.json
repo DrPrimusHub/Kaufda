@@ -4,13 +4,13 @@
   "order": 2,
   "limit": 0.5834,
   "unit": "pro Liter",
-  "schedule": "Sonntag, 12 Uhr",
+  "schedule": "Sonntag, 8 Uhr",
   "photo": {
     "url": "https://www.aktionspreis.de/produkt_bilder/gerolsteiner-kasten-12-x-1l.webp"
   },
   "checkedAt": "2026-12-24",
   "status": "kein_treffer",
-  "summary": "Kein Kasten unter der Grenze. REWE ist mit 8,49 € je Kasten am günstigsten.",
+  "summary": "Kein Kasten unter der Grenze. REWE ist mit 8,49 € je Kasten am günstigsten. Bei Lidl, Aldi Nord, Penny und Norma war kein Kasten zu finden.",
   "offers": [
     {
       "store": "REWE",
@@ -28,6 +28,15 @@
       "to": "2026-12-24",
       "confirmed": false,
       "note": "Sorte Medium nicht genannt"
+    },
+    {
+      "store": "Getränkeland",
+      "pack": "Kasten 12 × 1 l für 9,49 €",
+      "value": 0.791,
+      "to": "2027-01-02",
+      "confirmed": false,
+      "note": "Sorte Medium nicht genannt",
+      "url": "https://www.aktionspreis.de/angebote/gerolsteiner-kasten-12-x-1l"
     }
   ],
   "sources": [
@@ -38,6 +47,10 @@
     {
       "title": "marktguru",
       "url": "https://www.marktguru.de/b/gerolsteiner"
+    },
+    {
+      "title": "Aktionspreis",
+      "url": "https://www.aktionspreis.de/angebote/gerolsteiner-kasten-12-x-1l"
     }
   ],
   "runs": [
@@ -45,6 +58,24 @@
       "date": "2026-12-24",
       "best": 0.708,
       "store": "REWE"
+    }
+  ],
+  "markets": [
+    {
+      "store": "Kaufland",
+      "pack": "Kasten 12 × 1 l für 6,29 €",
+      "value": 0.524,
+      "seen": "letzte Aktion November 2026",
+      "note": "Sorte nicht genannt",
+      "url": "https://www.aktionspreis.de/angebote/gerolsteiner-kasten-12-x-1l"
+    },
+    {
+      "store": "Edeka",
+      "pack": "Kasten 12 × 1 l Medium für 7,99 €",
+      "value": 0.666,
+      "seen": "gemeldet am 23.10.2026",
+      "note": "Aktion bis 19.12. für 6,49 €",
+      "url": "https://www.supermarktcheck.de/product/234738-gerolsteiner-mineralwasser-medium-12-x-1-liter"
     }
   ]
 }

@@ -4,22 +4,14 @@
   "order": 1,
   "limit": 0.4445,
   "unit": "pro Liter",
-  "schedule": "Sonntag, 12 Uhr",
+  "schedule": "Sonntag, 8 Uhr",
   "photo": {
     "url": "https://coppenrath-feingebaeck.shop/cdn/shop/files/ebc0abec21e9da23c6b4dde93c8fd56e-03057640186158_ixqjipso9ph_Danone_Volvic_naturelle_1_2C5L_Gebinde_Fooody4u.jpg?v=1782369453&width=990"
   },
   "checkedAt": "2026-12-24",
   "status": "treffer",
-  "summary": "Lidl ist bis heute am günstigsten. Ab 28.12. ist bisher nur Penny bekannt, knapp über der Grenze.",
+  "summary": "Aldi Nord ist bis heute am günstigsten. Ab 28.12. haben Penny und Norma Volvic für 0,69 € je Flasche, knapp über der Grenze.",
   "offers": [
-    {
-      "store": "Lidl",
-      "pack": "Einzelflasche ab 0,49 €",
-      "value": 0.327,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
-      "confirmed": true
-    },
     {
       "store": "Aldi Nord",
       "pack": "Einzelflasche 0,55 €",
@@ -27,6 +19,15 @@
       "from": "2026-12-21",
       "to": "2026-12-24",
       "confirmed": true
+    },
+    {
+      "store": "Lidl",
+      "pack": "Einzelflasche 0,59 €",
+      "value": 0.393,
+      "from": "2026-12-21",
+      "to": "2026-12-24",
+      "confirmed": true,
+      "note": "mit Lidl-App 0,49 €"
     },
     {
       "store": "Kaufland",
@@ -52,6 +53,15 @@
       "from": "2026-12-28",
       "to": "2027-01-03",
       "confirmed": true
+    },
+    {
+      "store": "Norma",
+      "pack": "Einzelflasche 0,69 €",
+      "value": 0.46,
+      "from": "2026-12-28",
+      "to": "2027-01-02",
+      "confirmed": true,
+      "note": "mit Norma-App 0,49 €"
     }
   ],
   "sources": [
@@ -62,13 +72,47 @@
     {
       "title": "marktguru",
       "url": "https://www.marktguru.de/b/volvic"
+    },
+    {
+      "title": "Aktionspreis",
+      "url": "https://www.aktionspreis.de/angebote/volvic-1-5l"
     }
   ],
   "runs": [
     {
       "date": "2026-12-24",
-      "best": 0.327,
-      "store": "Lidl"
+      "best": 0.367,
+      "store": "Aldi Nord"
+    }
+  ],
+  "markets": [
+    {
+      "store": "Netto Marken-Discount",
+      "pack": "Einzelflasche 0,79 €",
+      "value": 0.527,
+      "seen": "letzte Aktion Oktober 2026",
+      "url": "https://www.discounto.de/Aktuelle-Angebote/Volvic/Angebot-Gruppe:Wasser/"
+    },
+    {
+      "store": "REWE",
+      "pack": "6er-Pack 7,14 €",
+      "value": 0.793,
+      "seen": "Regalpreis, Datum unbekannt",
+      "url": "https://www.supermarktcheck.de/product/12603-volvic-mineralwasser-"
+    },
+    {
+      "store": "Edeka",
+      "pack": "Einzelflasche 1,35 €",
+      "value": 0.9,
+      "seen": "Regalpreis, Datum unbekannt",
+      "url": "https://www.supermarktcheck.de/product/12603-volvic-mineralwasser-"
+    },
+    {
+      "store": "Kaufland",
+      "pack": "Einzelflasche 1,35 €",
+      "value": 0.9,
+      "seen": "Normalpreis laut Prospekt, Oktober 2026",
+      "url": "https://www.discounto.de/Aktuelle-Angebote/Volvic/Angebot-Gruppe:Wasser/"
     }
   ]
 }
