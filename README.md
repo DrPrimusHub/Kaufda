@@ -13,3 +13,5 @@ Das Repository ist öffentlich: keine Namen, Adressen oder Zugangsdaten ablegen.
 `markets` enthält je Markt den letzten bekannten Preis (`seen`: Herkunft und Datum). Die Seite zeigt ihn nur, wenn der Markt kein gültiges Angebot in `offers` hat.
 
 `app: true` kennzeichnet Preise, die nur mit der App des Händlers gelten. Sie zählen normal mit; der Preis ohne App steht in `note`.
+
+`max` in einem Angebot ist die Höchstmenge laut Prospekt oder Händler. `limits` enthält Erfahrungswerte je Markt und wird angezeigt, wenn `max` fehlt.

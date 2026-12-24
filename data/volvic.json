@@ -116,5 +116,11 @@
       "seen": "Normalpreis laut Prospekt, Oktober 2026",
       "url": "https://www.discounto.de/Aktuelle-Angebote/Volvic/Angebot-Gruppe:Wasser/"
     }
+  ],
+  "limits": [
+    {
+      "store": "Lidl",
+      "text": "etwa 4–5 Packungen je Einkauf (Erfahrung im Markt, nicht aus dem Prospekt)"
+    }
   ]
 }
