@@ -5,6 +5,11 @@
   "limit": 0.5834,
   "unit": "pro Liter",
   "schedule": "Sonntag, 12 Uhr",
+  "photo": {
+    "url": "https://images.openfoodfacts.org/images/products/000/004/221/4403/front_de.13.400.jpg",
+    "author": "kiliweb",
+    "page": "https://world.openfoodfacts.org/cgi/product_image.pl?code=42214403&id=front_de"
+  },
   "checkedAt": "2026-12-24",
   "status": "kein_treffer",
   "summary": "Kein Kasten unter der Grenze. REWE ist mit 8,49 € je Kasten am günstigsten.",

@@ -5,6 +5,11 @@
   "limit": 0.32,
   "unit": "pro Waschladung",
   "schedule": "Sonntag, 12 Uhr",
+  "photo": {
+    "url": "https://images.openfoodfacts.org/images/products/401/520/003/5000/front_de.4.400.jpg",
+    "author": "prepperapp",
+    "page": "https://world.openfoodfacts.org/cgi/product_image.pl?code=4015200035000&id=front_de"
+  },
   "checkedAt": "2026-12-24",
   "status": "kein_treffer",
   "summary": "Kein bestätigtes Angebot. Rossmann wirbt mit 20 % auf Persil, ob Megaperls dazugehören, ist offen.",
