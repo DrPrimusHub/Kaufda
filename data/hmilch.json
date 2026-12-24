@@ -1,31 +1,22 @@
 {
   "name": "H-Milch Bio laktosefrei",
-  "variant": "Alle Hersteller, haltbar, alle Fettstufen",
+  "variant": "3,5 % Fett, haltbar, alle Hersteller",
   "order": 5,
   "limit": 0.99,
   "unit": "pro Liter",
   "schedule": "Sonntag, 12 Uhr",
   "checkedAt": "2026-12-24",
   "status": "kein_treffer",
-  "summary": "Kein Prospektangebot gefunden. Die bekannten Regalpreise liegen deutlich über der Grenze.",
+  "summary": "Kein Prospektangebot für 3,5 % gefunden. Der einzige bekannte Regalpreis liegt weit über der Grenze.",
   "offers": [
     {
-      "store": "dm",
-      "pack": "Berchtesgadener Land 1,5 %, 1 l für 1,65 €",
-      "value": 1.65,
+      "store": "REWE",
+      "pack": "MinusL Bio 3,5 %, 1 l für 2,15 €",
+      "value": 2.15,
       "confirmed": false,
       "regular": true,
       "note": "Stand des Preises unklar",
-      "url": "https://www.dm.de/p/d/1507718/berchtesgadener-land-milch-haltbare-alpenmilch-1-5-prozent-fett-laktosefrei"
-    },
-    {
-      "store": "Rossmann",
-      "pack": "Alnavit 1,5 %, 1 l für 1,89 €",
-      "value": 1.89,
-      "confirmed": false,
-      "regular": true,
-      "note": "Stand des Preises unklar",
-      "url": "https://www.rossmann.de/de/lebensmittel-alnavit-bio-laktosefreie-h-milch-15-/p/4260546673274"
+      "url": "https://www.supermarktcheck.de/rewe/sortiment/h-bio-vollmilch/"
     }
   ],
   "sources": [
@@ -36,6 +27,10 @@
     {
       "title": "marktguru MinusL",
       "url": "https://www.marktguru.de/b/minus-l"
+    },
+    {
+      "title": "Supermarktcheck",
+      "url": "https://www.supermarktcheck.de/rewe/sortiment/h-bio-vollmilch/"
     }
   ],
   "runs": []
