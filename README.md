@@ -8,4 +8,4 @@ Kleine Übersichtsseite für Angebote aus Berliner Supermärkten und Drogerien.
 `value` ist der Preis pro Liter (ohne Pfand) oder pro Waschladung in Euro, `limit` die Preisgrenze, `runs` der Verlauf der Bestpreise.
 Das Repository ist öffentlich: keine Namen, Adressen oder Zugangsdaten ablegen.
 
-`photo` ist das Produktfoto: `url` (images.openfoodfacts.org), `author` und `page` für den Bildnachweis. Fotos: Open Food Facts, CC BY-SA 3.0. Lädt ein Foto nicht, erscheint die Zeichnung.
+`photo.url` ist das Produktbild: eine Datei in `img/` (`img/name.webp`) oder ein Foto von images.openfoodfacts.org, dann mit `author` und `page` für den Bildnachweis. Lädt ein Bild nicht, erscheint die Zeichnung.

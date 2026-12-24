@@ -6,9 +6,7 @@
   "unit": "pro Liter",
   "schedule": "Sonntag, 12 Uhr",
   "photo": {
-    "url": "https://images.openfoodfacts.org/images/products/305/764/018/6158/front_de.79.400.jpg",
-    "author": "macrofactor",
-    "page": "https://world.openfoodfacts.org/cgi/product_image.pl?code=3057640186158&id=front_de"
+    "url": "img/volvic.webp"
   },
   "checkedAt": "2026-12-24",
   "status": "treffer",

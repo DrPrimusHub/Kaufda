@@ -6,9 +6,7 @@
   "unit": "pro Packung",
   "schedule": "Sonntag, 12 Uhr",
   "photo": {
-    "url": "https://images.openfoodfacts.org/images/products/400/195/416/1010/front_de.344.400.jpg",
-    "author": "dani6630",
-    "page": "https://world.openfoodfacts.org/cgi/product_image.pl?code=4001954161010&id=front_de"
+    "url": "img/kerrygold.webp"
   },
   "checkedAt": "2026-12-24",
   "status": "treffer",

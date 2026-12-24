@@ -6,9 +6,7 @@
   "unit": "pro Liter",
   "schedule": "Sonntag, 12 Uhr",
   "photo": {
-    "url": "https://images.openfoodfacts.org/images/products/000/004/221/4403/front_de.13.400.jpg",
-    "author": "kiliweb",
-    "page": "https://world.openfoodfacts.org/cgi/product_image.pl?code=42214403&id=front_de"
+    "url": "img/gerolsteiner.webp"
   },
   "checkedAt": "2026-12-24",
   "status": "kein_treffer",
