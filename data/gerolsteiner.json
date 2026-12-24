@@ -1,0 +1,47 @@
+{
+  "name": "Gerolsteiner Medium",
+  "variant": "Kasten, ohne Pfand (Grenze 7,00 € für 12 × 1 l)",
+  "order": 2,
+  "limit": 0.5834,
+  "unit": "pro Liter",
+  "schedule": "Sonntag, 12 Uhr",
+  "checkedAt": "2026-12-24",
+  "status": "kein_treffer",
+  "summary": "Kein Kasten unter der Grenze. REWE ist mit 8,49 € je Kasten am günstigsten.",
+  "offers": [
+    {
+      "store": "REWE",
+      "pack": "Kasten 12 × 1 l für 8,49 €",
+      "value": 0.708,
+      "from": "2026-12-21",
+      "to": "2026-12-24",
+      "confirmed": true
+    },
+    {
+      "store": "Kaufland",
+      "pack": "6 × 1 l für 5,79 €",
+      "value": 0.965,
+      "from": "2026-12-21",
+      "to": "2026-12-24",
+      "confirmed": false,
+      "note": "Sorte Medium nicht genannt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "kaufDA",
+      "url": "https://www.kaufda.de/Berlin/Angebote/Gerolsteiner"
+    },
+    {
+      "title": "marktguru",
+      "url": "https://www.marktguru.de/b/gerolsteiner"
+    }
+  ],
+  "runs": [
+    {
+      "date": "2026-12-24",
+      "best": 0.708,
+      "store": "REWE"
+    }
+  ]
+}

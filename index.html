@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Angebote Berlin</title>
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-title" content="Angebote">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17140a);--ink:light-dark(#1b1708,#fff6d6);--sub:light-dark(#5e5638,#c9bd92);--sun:light-dark(#ffd60a,#3d3300);--red:light-dark(#d4121f,#ff5a55);--tag:#d4121f;--bar:light-dark(#1b1708,#ffd60a);--track:light-dark(#f3edd6,#2b2614);--line:light-dark(#ddd4b4,#4a4226)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+p{margin:0}a{color:inherit}a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.in{max-width:1240px;margin:auto;padding:0 clamp(16px,4vw,48px)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--sun);padding:clamp(24px,4vw,44px) 0 clamp(20px,3vw,32px)}
+h1{font-size:clamp(34px,6vw,52px);max-width:18ch}
+header p{margin-top:10px;max-width:62ch}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;max-width:640px}
+nav:empty{display:none}
+nav a{background:#1b1708;color:#fff;text-decoration:none;padding:9px 10px 10px;min-height:44px;font-size:14px;line-height:1.25;-webkit-tap-highlight-color:transparent}
+nav a.hit{background:var(--tag)}nav strong{display:block;font-size:28px;margin:2px 0}nav span{display:block}
+@media(max-width:640px){header{padding:16px 0 18px}h1{font-size:30px;max-width:none}header p{margin-top:6px;font-size:15px}}
+</style>
+<header><div class="in"><h1 id="title">Angebote werden geladen</h1><p id="intro">Preise ohne Pfand, Standort Berlin.</p><nav id="nav" aria-label="Produkte"></nav></div></header>
+<style>
+article{padding:clamp(28px,4vw,48px) 0;border-bottom:2px solid var(--line)}
+article .in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px clamp(24px,4vw,56px)}
+h2{font-size:32px}
+.pic{background:var(--sun);height:250px;position:relative;margin:14px 0 12px;display:flex;align-items:flex-end;padding-left:18px}
+.pic svg{height:225px;width:auto;max-width:56%}
+.tag{position:absolute;right:-8px;top:22px;background:var(--tag);color:#fff;padding:10px 14px 12px;transform:rotate(-4deg);text-align:right}
+.tag.no{background:#1b1708}
+.tag .big{font-size:44px;display:block}.tag span{font-size:14px;display:block;line-height:1.25}
+.sub{color:var(--sub);font-size:15px}
+.sum{font-size:18px;margin-bottom:16px;max-width:60ch}
+.warn{color:var(--red);font-weight:600;margin-bottom:12px}
+.lim{color:var(--red);font-weight:600;font-size:14px;margin-bottom:4px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:8px 0}
+.row{text-decoration:none;-webkit-tap-highlight-color:transparent}.row u{color:var(--ink);white-space:nowrap;margin-left:4px}.row:active{background:var(--track)}@media(hover:hover){.row:hover{background:var(--track)}}
+.row b{font-weight:600}.row .pr{font:800 24px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;text-align:right}
+.track{grid-column:1/-1;height:16px;background:var(--track);position:relative;margin:4px 0 3px}
+.track i{position:absolute;inset:0 auto 0 0;background:var(--bar)}
+.hit i{background:var(--tag)}.hit .pr{color:var(--red)}
+.track::after{content:"";position:absolute;left:var(--l);top:-4px;bottom:-4px;border-left:3px dashed var(--red)}
+.row .sub{grid-column:1/-1;font-size:14px}
+.off{opacity:.55}.open i{background:repeating-linear-gradient(135deg,var(--bar) 0 5px,transparent 5px 10px)}
+.hist{margin-top:18px}.hist h3{font-size:16px;margin:0 0 6px}.hist svg{display:block;width:100%;height:110px}
+.src{margin-top:14px;font-size:14px;color:var(--sub)}.src a{display:inline-block;padding:6px 12px 6px 0}
+footer{padding:24px 0 48px;color:var(--sub);font-size:15px}
+#empty{padding:48px 0;font-size:18px}
+@media(max-width:640px){article .in{grid-template-columns:minmax(0,1fr)}.tag{right:12px;top:14px}article{padding:24px 0;scroll-margin-top:0}article .in{gap:14px}h2{font-size:28px}.pic{height:158px;margin:10px 0 8px}.pic svg{height:142px}.tag .big{font-size:42px}.sum{font-size:17px;margin-bottom:12px}.row{padding:6px 0}.track{height:18px}.src{margin-top:8px}.src a{padding:11px 18px 11px 0;min-height:44px;font-size:16px}footer{padding:20px 0 calc(32px + env(safe-area-inset-bottom,0px))}}
+html{-webkit-text-size-adjust:100%}
+@media(max-width:374px){nav{gap:6px}nav a{padding:8px 7px;font-size:13px}nav strong{font-size:23px}}
+</style>
+<main id="list"><div class="in" id="empty">Einen Moment, die letzten Ergebnisse kommen gleich.</div></main>
+<footer><div class="in">Ein Tipp auf einen Balken öffnet die Prospektseite des Händlers bei kaufDA in einem neuen Fenster. Rote Balken liegen unter deiner Preisgrenze (gestrichelte Linie), schraffierte sind nicht bestätigt, blasse sind abgelaufen. Preise können je nach Filiale abweichen.</div></footer>
+<script>{
+const $=i=>document.getElementById(i),
+esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),
+eur=v=>Number(v).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+'\u00a0€',
+num=v=>Number.isFinite(Number(v))&&v!==null&&v!=='',
+dt=s=>/^\d{4}-\d\d-\d\d/.test(s||'')?`${+s.slice(8,10)}.${+s.slice(5,7)}.`:'',
+day=()=>{const d=new Date;return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`},
+art={
+volvic:`<svg viewBox="0 0 170 260" aria-hidden="true"><ellipse cx="88" cy="254" rx="80" ry="6" fill="#0003"/>${[96,8,52].map((x,i)=>`<g transform="translate(${x} ${i<2?0:8})"><rect x="22" y="4" width="22" height="16" rx="3" fill="#0b7d4b"/><path d="M24 20h18v16c0 14 20 20 20 46v154c0 6-4 10-10 10H14c-6 0-10-4-10-10V82c0-26 20-32 20-46z" fill="${i<2?'#9fd8ea':'#c4ebf5'}"/><path d="M46 44c10 10 16 18 16 38v154c0 6-4 10-10 10h-6z" fill="#4fa9c4" opacity=".55"/><rect x="4" y="104" width="58" height="62" fill="#fff"/><path d="M4 156l18-32 10 14 8-10 22 28v10H4z" fill="#0b7d4b"/><path d="M8 184h50M8 200h50M8 216h50" stroke="#4fa9c4" stroke-width="3"/></g>`).join('')}</svg>`,
+gerolsteiner:`<svg viewBox="0 0 190 240" aria-hidden="true"><ellipse cx="95" cy="234" rx="92" ry="6" fill="#0003"/>${[14,56,98,140].map(x=>`<g transform="translate(${x} 10)"><rect x="11" width="14" height="12" rx="2" fill="#c5cbd0"/><path d="M12 12h12v26c0 12 12 16 12 34v80H0V72c0-18 12-22 12-34z" fill="#7cc3cf"/><path d="M25 40c6 8 11 16 11 32v80h-9z" fill="#3b8b9c"/><rect y="78" width="36" height="24" fill="#fff"/></g>`).join('')}<path d="M4 110h182v112c0 5-4 8-8 8H12c-5 0-8-3-8-8z" fill="#1c4f9c"/><path d="M150 110h36v112c0 5-4 8-8 8h-28z" fill="#123a77"/><rect x="62" y="124" width="66" height="20" rx="10" fill="#0c2852"/><path d="M4 160h182M4 196h182" stroke="#123a77" stroke-width="5"/></svg>`,
+persil:`<svg viewBox="0 0 170 240" aria-hidden="true"><ellipse cx="85" cy="234" rx="80" ry="6" fill="#0003"/><path d="M18 22h134l8 196c0 8-6 14-14 14H24c-8 0-14-6-14-14z" fill="#0f8a4c"/><path d="M122 22h30l8 196c0 8-6 14-14 14h-26z" fill="#096337"/><path d="M14 8h142v20H14z" fill="#0b6e3c"/><circle cx="80" cy="104" r="46" fill="#fff"/>${[[62,92],[82,84],[102,96],[70,112],[92,114],[80,132]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="9" fill="${i%2?'#d4121f':'#2f7fd0'}"/><circle cx="${x-3}" cy="${y-3}" r="3" fill="#fff"/>`).join('')}<path d="M30 176h100M30 194h74" stroke="#fff" stroke-width="8"/></svg>`};
+const K='https://www.kaufda.de/Geschaefte/',shops=[[/^rewe/,'REWE'],[/^e[ -]?center/,'E-center'],[/^edeka/,'Edeka'],[/^penny/,'Penny-Markt'],[/^netto(?!.*scottie)/,'Netto-Marken-Discount'],[/^lidl/,'Lidl'],[/^aldi/,'Aldi-Nord'],[/^kaufland/,'Kaufland'],[/^rossmann/,'Rossmann'],[/^marktkauf/,'Marktkauf']],
+shop=(o,p)=>{const n=String(o.store).trim().toLowerCase();if(/^dm\b/.test(n))return ['https://www.dm.de/p/d/1460524/persil-vollwaschmittel-megaperls-universal-excellence','Bei dm ansehen'];
+ const h=shops.find(x=>x[0].test(n));if(h)return [K+h[1],'Prospekt öffnen'];
+ const q=(Array.isArray(p.sources)?p.sources:[]).find(x=>/^https:\/\//.test(x.url));return q?[q.url,'Angebot ansehen']:['https://www.kaufda.de/Berlin','Prospekte ansehen']};
+let prods=null,runs=[];
+const state=(o,t)=>o.to&&o.to<t?'off':o.from&&o.from>t?'soon':'now';
+function when(o,s){
+ if(s==='off')return `abgelaufen am ${dt(o.to)}`;
+ if(s==='soon')return `ab ${dt(o.from)}${o.to?' bis '+dt(o.to):''}`;
+ return o.to?`gültig bis ${dt(o.to)}`:o.regular?'Regalpreis':'Gültigkeit unbekannt'}
+function hist(id,lim){
+ const r=runs.filter(x=>x.product===id&&num(x.best)&&dt(x.date)).sort((a,b)=>a.date<b.date?-1:1).slice(-16);
+ if(r.length<2)return `<p class="sub">Der Preisverlauf erscheint ab der zweiten Prüfung.</p>`;
+ const v=r.map(x=>+x.best),hi=Math.max(...v,lim)*1.05,lo=Math.min(...v,lim)*.92,W=innerWidth<=640?Math.max(280,innerWidth-32):600,x=i=>20+i*(W-60)/(r.length-1),y=n=>85-(n-lo)/(hi-lo)*62,e=r.length-1;
+ return `<h3>Bester Preis je Prüfung</h3><svg viewBox="0 0 ${W} 110" role="img" aria-label="Verlauf: ${r.map(q=>dt(q.date)+' '+eur(q.best)).join(', ')}"><path d="M0 ${y(lim)}H${W}" stroke="var(--red)" stroke-width="2" stroke-dasharray="6 5"/><polyline points="${v.map((n,i)=>x(i)+','+y(n)).join(' ')}" fill="none" stroke="var(--bar)" stroke-width="3"/>${v.map((n,i)=>`<circle cx="${x(i)}" cy="${y(n)}" r="5" fill="${n<=lim?'var(--red)':'var(--bar)'}"/>`).join('')}<g fill="var(--ink)" font-size="14"><text x="4" y="106">${dt(r[0].date)}</text><text x="${W-4}" y="106" text-anchor="end">${dt(r[e].date)}</text><text x="${W-4}" y="${Math.max(14,y(v[e])-10)}" text-anchor="end">${eur(v[e])}</text></g></svg>`}
+function draw(){
+ if(!prods)return;
+ if(!prods.length){$('title').textContent='Noch keine Ergebnisse';$('list').innerHTML='<div class="in" id="empty">Nach der ersten Prüfung stehen hier Preise, Händler und Gültigkeit.</div>';return}
+ const t=day();let hits=0;const nav=[];
+ const html=[...prods].sort((a,b)=>(a.order||9)-(b.order||9)).map(p=>{
+  const lim=+p.limit,os=(Array.isArray(p.offers)?p.offers:[]).filter(o=>num(o.value)).map(o=>({...o,value:+o.value,s:state(o,t)})).sort((a,b)=>(a.s==='off')-(b.s==='off')||a.value-b.value),
+  best=os.find(o=>o.s!=='off'&&o.confirmed!==false),hit=best&&best.value<=lim,
+  max=Math.max(lim,...os.map(o=>o.value))*1.06,old=dt(p.checkedAt)&&(new Date(t)-new Date(p.checkedAt.slice(0,10)))/864e5>8;
+  if(hit)hits++;
+  nav.push(`<a class="${hit?'hit':''}" href="#${esc(p.id)}"><span>${esc(String(p.name).split(' ')[0])}</span><strong class="big">${best?eur(best.value):'–'}</strong><span>${best?esc(best.store)+'<br>'+esc(String(p.unit).replace('Waschladung','WL')):'kein Angebot'}</span></a>`);
+  return `<article id="${esc(p.id)}"><div class="in"><div><h2>${esc(p.name)}</h2><p class="sub">${esc(p.variant)}</p><div class="pic">${art[p.id]||''}<div class="tag ${hit?'':'no'}">${best?`<span>${esc(best.store)}</span><strong class="big">${eur(best.value)}</strong><span>${esc(p.unit)}</span>`:`<strong class="big">–</strong><span>kein gültiges Angebot</span>`}</div></div><p class="sub">Geprüft am ${dt(p.checkedAt)||'–'} Nächste Prüfung: ${esc(p.schedule)}</p></div>
+  <div>${old?'<p class="warn">Diese Daten sind älter als eine Woche. Die letzte Prüfung hat nichts eingetragen.</p>':''}${p.status==='fehler'?'<p class="warn">Bei der letzten Prüfung waren Quellen nicht lesbar.</p>':''}<p class="sum">${esc(p.summary)}</p><p class="lim">Deine Grenze: ${eur(lim)} ${esc(p.unit)}</p>
+  ${os.map(o=>{const [u,l]=shop(o,p);return `<a target="_blank" rel="noopener" href="${esc(u)}" class="row ${o.s==='off'?'off':''} ${o.confirmed===false?'open':o.value<=lim?'hit':''}" style="--l:${lim/max*100}%"><b>${esc(o.store)}</b><span class="pr">${eur(o.value)}</span><div class="track"><i style="width:${o.value/max*100}%"></i></div><span class="sub">${[o.pack,when(o,o.s),o.confirmed===false?'nicht bestätigt':'',o.note].filter(Boolean).map(esc).join(', ')} <u>${l}</u></span></a>`}).join('')}
+  <div class="hist">${hist(p.id,lim)}</div><p class="src">${(Array.isArray(p.sources)?p.sources:[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>`<a href="${esc(s.url)}">${esc(s.title)}</a>`).join('')}</p></div></div></article>`}).join('');
+ $('title').textContent=hits?`${hits} von ${prods.length} Produkten ${hits===1?'liegt':'liegen'} unter deiner Grenze`:'Gerade nichts unter deiner Grenze';
+ $('list').innerHTML=html;$('nav').innerHTML=nav.join('')}
+let ww=innerWidth;addEventListener('resize',()=>{if(innerWidth!==ww){ww=innerWidth;draw()}});
+const fail=m=>{if(!prods){$('title').textContent='Keine Daten geladen';$('empty').textContent=m}};
+const ids=['volvic','gerolsteiner','persil'];
+async function load(){
+ const res=await Promise.all(ids.map(async id=>{try{const c=new AbortController,t=setTimeout(()=>c.abort(),10000),r=await fetch(`data/${id}.json?t=${Date.now()}`,{cache:'no-store',signal:c.signal});clearTimeout(t);return r.ok?{...await r.json(),id}:null}catch{return null}}));
+ const ok=res.filter(Boolean);
+ if(!ok.length)return fail('Die Ergebnisse laden gerade nicht. Prüfe die Internetverbindung und öffne die Seite neu.');
+ prods=ok;runs=ok.flatMap(p=>(Array.isArray(p.runs)?p.runs:[]).map(r=>({...r,product:p.id})));draw()}
+load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+}</script></body></html>

@@ -1,0 +1,71 @@
+{
+  "name": "Volvic Naturelle",
+  "variant": "1,5-l-Flaschen, ohne Pfand (Grenze 4,00 € für 6 Flaschen)",
+  "order": 1,
+  "limit": 0.4445,
+  "unit": "pro Liter",
+  "schedule": "Sonntag, 12 Uhr",
+  "checkedAt": "2026-12-24",
+  "status": "treffer",
+  "summary": "Lidl ist bis heute am günstigsten. Ab 28.12. ist bisher nur Penny bekannt, knapp über der Grenze.",
+  "offers": [
+    {
+      "store": "Lidl",
+      "pack": "Einzelflasche ab 0,49 €",
+      "value": 0.327,
+      "from": "2026-12-21",
+      "to": "2026-12-24",
+      "confirmed": true
+    },
+    {
+      "store": "Aldi Nord",
+      "pack": "Einzelflasche 0,55 €",
+      "value": 0.367,
+      "from": "2026-12-21",
+      "to": "2026-12-24",
+      "confirmed": true
+    },
+    {
+      "store": "Kaufland",
+      "pack": "Einzelflasche 0,59 €",
+      "value": 0.393,
+      "from": "2026-12-21",
+      "to": "2026-12-24",
+      "confirmed": true
+    },
+    {
+      "store": "REWE",
+      "pack": "6er-Pack 3,99 €",
+      "value": 0.443,
+      "from": "2026-12-21",
+      "to": "2026-12-24",
+      "confirmed": true,
+      "note": "mit App 0,20 € Bonus"
+    },
+    {
+      "store": "Penny",
+      "pack": "Einzelflasche ab 0,69 €",
+      "value": 0.46,
+      "from": "2026-12-28",
+      "to": "2027-01-03",
+      "confirmed": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "kaufDA",
+      "url": "https://www.kaufda.de/Angebote/Volvic"
+    },
+    {
+      "title": "marktguru",
+      "url": "https://www.marktguru.de/b/volvic"
+    }
+  ],
+  "runs": [
+    {
+      "date": "2026-12-24",
+      "best": 0.327,
+      "store": "Lidl"
+    }
+  ]
+}
