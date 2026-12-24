@@ -19,11 +19,11 @@ p{margin:0}a{color:inherit}a:focus-visible{outline:3px solid var(--red);outline-
 header{background:var(--sun);padding:clamp(24px,4vw,44px) 0 clamp(20px,3vw,32px)}
 h1{font-size:clamp(34px,6vw,52px);max-width:18ch}
 header p{margin-top:10px;max-width:62ch}
-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px;max-width:860px}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:16px;max-width:1000px}
 nav:empty{display:none}
 nav a{background:#1b1708;color:#fff;text-decoration:none;padding:9px 10px 10px;min-height:44px;font-size:14px;line-height:1.25;-webkit-tap-highlight-color:transparent}
 nav a.hit{background:var(--tag)}nav strong{display:block;font-size:28px;margin:2px 0}nav span{display:block}
-@media(max-width:640px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}header{padding:16px 0 18px}h1{font-size:30px;max-width:none}header p{margin-top:6px;font-size:15px}}
+@media(max-width:640px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav a:last-child:nth-child(odd){grid-column:1/-1}header{padding:16px 0 18px}h1{font-size:30px;max-width:none}header p{margin-top:6px;font-size:15px}}
 </style>
 <header><div class="in"><h1 id="title">Angebote werden geladen</h1><p id="intro">Preise ohne Pfand, Standort Berlin.</p><nav id="nav" aria-label="Produkte"></nav></div></header>
 <style>
@@ -72,9 +72,10 @@ art={
 volvic:`<svg viewBox="0 0 170 260" aria-hidden="true"><ellipse cx="88" cy="254" rx="80" ry="6" fill="#0003"/>${[96,8,52].map((x,i)=>`<g transform="translate(${x} ${i<2?0:8})"><rect x="22" y="4" width="22" height="16" rx="3" fill="#0b7d4b"/><path d="M24 20h18v16c0 14 20 20 20 46v154c0 6-4 10-10 10H14c-6 0-10-4-10-10V82c0-26 20-32 20-46z" fill="${i<2?'#9fd8ea':'#c4ebf5'}"/><path d="M46 44c10 10 16 18 16 38v154c0 6-4 10-10 10h-6z" fill="#4fa9c4" opacity=".55"/><rect x="4" y="104" width="58" height="62" fill="#fff"/><path d="M4 156l18-32 10 14 8-10 22 28v10H4z" fill="#0b7d4b"/><path d="M8 184h50M8 200h50M8 216h50" stroke="#4fa9c4" stroke-width="3"/></g>`).join('')}</svg>`,
 gerolsteiner:`<svg viewBox="0 0 190 240" aria-hidden="true"><ellipse cx="95" cy="234" rx="92" ry="6" fill="#0003"/>${[14,56,98,140].map(x=>`<g transform="translate(${x} 10)"><rect x="11" width="14" height="12" rx="2" fill="#c5cbd0"/><path d="M12 12h12v26c0 12 12 16 12 34v80H0V72c0-18 12-22 12-34z" fill="#7cc3cf"/><path d="M25 40c6 8 11 16 11 32v80h-9z" fill="#3b8b9c"/><rect y="78" width="36" height="24" fill="#fff"/></g>`).join('')}<path d="M4 110h182v112c0 5-4 8-8 8H12c-5 0-8-3-8-8z" fill="#1c4f9c"/><path d="M150 110h36v112c0 5-4 8-8 8h-28z" fill="#123a77"/><rect x="62" y="124" width="66" height="20" rx="10" fill="#0c2852"/><path d="M4 160h182M4 196h182" stroke="#123a77" stroke-width="5"/></svg>`,
 persil:`<svg viewBox="0 0 170 240" aria-hidden="true"><ellipse cx="85" cy="234" rx="80" ry="6" fill="#0003"/><path d="M18 22h134l8 196c0 8-6 14-14 14H24c-8 0-14-6-14-14z" fill="#0f8a4c"/><path d="M122 22h30l8 196c0 8-6 14-14 14h-26z" fill="#096337"/><path d="M14 8h142v20H14z" fill="#0b6e3c"/><circle cx="80" cy="104" r="46" fill="#fff"/>${[[62,92],[82,84],[102,96],[70,112],[92,114],[80,132]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="9" fill="${i%2?'#d4121f':'#2f7fd0'}"/><circle cx="${x-3}" cy="${y-3}" r="3" fill="#fff"/>`).join('')}<path d="M30 176h100M30 194h74" stroke="#fff" stroke-width="8"/></svg>`,
+hmilch:`<svg viewBox="0 0 130 240" aria-hidden="true"><ellipse cx="65" cy="234" rx="60" ry="6" fill="#0003"/><path d="M14 66l16-40h70l16 40v166H14z" fill="#fff"/><path d="M84 66l16-40 16 40v166H84z" fill="#cfe0ea"/><path d="M28 12h74v16H28z" fill="#2f7fd0"/><path d="M14 150c18-14 34 12 52 0s34-10 50 0v82H14z" fill="#2f7fd0"/><path d="M34 118c0-22 16-30 32-30 0 22-12 32-32 30z" fill="#2e7d3c"/></svg>`,
 kerrygold:`<svg viewBox="0 0 220 170" aria-hidden="true"><ellipse cx="110" cy="162" rx="104" ry="6" fill="#0003"/><path d="M10 70l34-34h166l-34 34z" fill="#fff3b8"/><path d="M176 70l34-34v88l-34 34z" fill="#c9a227"/><path d="M10 70h166v88H10z" fill="#f2cf4a"/><path d="M10 88h166v14H10zM10 130h166v10H10z" fill="#fff" opacity=".7"/><path d="M40 70l34-34h26L66 70v88H40z" fill="#2e7d3c" opacity=".85"/></svg>`};
 const K='https://www.kaufda.de/Geschaefte/',shops=[[/^rewe/,'REWE'],[/^e[ -]?center/,'E-center'],[/^edeka/,'Edeka'],[/^penny/,'Penny-Markt'],[/^netto(?!.*scottie)/,'Netto-Marken-Discount'],[/^lidl/,'Lidl'],[/^aldi/,'Aldi-Nord'],[/^kaufland/,'Kaufland'],[/^rossmann/,'Rossmann'],[/^marktkauf/,'Marktkauf']],
-shop=(o,p)=>{const n=String(o.store).trim().toLowerCase();if(/^dm\b/.test(n))return ['https://www.dm.de/p/d/1460524/persil-vollwaschmittel-megaperls-universal-excellence','Bei dm ansehen'];
+shop=(o,p)=>{const n=String(o.store).trim().toLowerCase();if(/^https:\/\//.test(o.url||''))return [o.url,'Beim Händler ansehen'];if(/^dm\b/.test(n))return p.id!=='persil'?['https://www.dm.de/search?query='+encodeURIComponent(p.name),'Bei dm suchen']:['https://www.dm.de/p/d/1460524/persil-vollwaschmittel-megaperls-universal-excellence','Bei dm ansehen'];
  const h=shops.find(x=>x[0].test(n));if(h)return [K+h[1],'Prospekt öffnen'];
  const q=(Array.isArray(p.sources)?p.sources:[]).find(x=>/^https:\/\//.test(x.url));return q?[q.url,'Angebot ansehen']:['https://www.kaufda.de/Berlin','Prospekte ansehen']};
 let prods=null,runs=[];
@@ -106,7 +107,7 @@ function draw(){
  $('list').innerHTML=html;$('nav').innerHTML=nav.join('')}
 let ww=innerWidth;addEventListener('resize',()=>{if(innerWidth!==ww){ww=innerWidth;draw()}});
 const fail=m=>{if(!prods){$('title').textContent='Keine Daten geladen';$('empty').textContent=m}};
-const ids=['volvic','gerolsteiner','persil','kerrygold'];
+const ids=['volvic','gerolsteiner','persil','kerrygold','hmilch'];
 async function load(){
  const res=await Promise.all(ids.map(async id=>{try{const c=new AbortController,t=setTimeout(()=>c.abort(),10000),r=await fetch(`data/${id}.json?t=${Date.now()}`,{cache:'no-store',signal:c.signal});clearTimeout(t);return r.ok?{...await r.json(),id}:null}catch{return null}}));
  const ok=res.filter(Boolean);
