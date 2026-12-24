@@ -7,8 +7,19 @@
   "schedule": "Sonntag, 8 Uhr",
   "checkedAt": "2026-12-24",
   "status": "kein_treffer",
-  "summary": "Kein Prospektangebot für 3,5 % gefunden. Die bekannten Regalpreise liegen deutlich über der Grenze.",
-  "offers": [],
+  "summary": "Kein Angebot bis 1,29 € pro Liter für die kommende Woche gefunden. Am günstigsten ist MinusL H-Milch bei Edeka für 1,59 €, Bio und 3,5 % sind dort nicht bestätigt.",
+  "offers": [
+    {
+      "store": "Edeka",
+      "pack": "MinusL H-Milch, 1 l für 1,59 €",
+      "value": 1.59,
+      "from": "2026-12-28",
+      "to": "2027-01-02",
+      "confirmed": false,
+      "note": "Bio und 3,5 % Fett nicht genannt; Gültigkeit in Berliner Märkten nicht bestätigt",
+      "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/minus-l-h-milch-angebot-73634575/"
+    }
+  ],
   "sources": [
     {
       "title": "marktguru Milch",
@@ -19,8 +30,16 @@
       "url": "https://www.marktguru.de/b/minus-l"
     },
     {
-      "title": "Supermarktcheck",
-      "url": "https://www.supermarktcheck.de/rewe/sortiment/h-bio-vollmilch/"
+      "title": "prospektangebote.de MinusL H-Milch bei Edeka",
+      "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/minus-l-h-milch-angebot-73634575/"
+    },
+    {
+      "title": "prospektangebote.de H-Milch",
+      "url": "https://www.prospektangebote.de/angebote/h-milch"
+    },
+    {
+      "title": "Supermarktcheck MinusL Bio 3,5 %",
+      "url": "https://www.supermarktcheck.de/product/222396-minusl-bio-h-vollmilch-laktosefrei-35-1l"
     }
   ],
   "runs": [],
