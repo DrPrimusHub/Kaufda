@@ -8,9 +8,9 @@
   "photo": {
     "url": "img/kerrygold.webp"
   },
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-27",
   "status": "treffer",
-  "summary": "Ab 28.12. hat Aldi Nord sie für 1,49 €. Weitere Angebote für die kommende Woche sind nicht belegt.",
+  "summary": "Ab 28.12. hat Aldi Nord sie für 1,49 €. Weitere Angebote in Berlin sind für die kommende Woche nicht belegt.",
   "offers": [
     {
       "store": "Aldi Nord",
@@ -19,26 +19,35 @@
       "from": "2026-12-28",
       "to": "2027-01-02",
       "confirmed": true,
-      "note": "versch. Sorten, z. B. Butter Original oder extra Ungesalzen"
+      "note": "Butter Original oder extra; ungesalzen in den Quellen nicht ausdrücklich genannt"
     }
   ],
   "sources": [
     {
-      "title": "marktguru",
-      "url": "https://www.marktguru.de/b/kerrygold"
-    },
-    {
       "title": "kaufDA",
-      "url": "https://www.kaufda.de/Angebote/Kerrygold"
+      "url": "https://www.kaufda.de/Angebote/Irische-Butter"
     },
     {
       "title": "aktionspreis.de",
       "url": "https://www.aktionspreis.de/angebote/aldi-nord/kerrygold-butter-250g"
+    },
+    {
+      "title": "prospektangebote.de",
+      "url": "https://www.prospektangebote.de/angebote/kerrygold"
+    },
+    {
+      "title": "marktguru",
+      "url": "https://www.marktguru.de/b/kerrygold"
     }
   ],
   "runs": [
     {
       "date": "2026-12-24",
+      "best": 1.49,
+      "store": "Aldi Nord"
+    },
+    {
+      "date": "2026-12-27",
       "best": 1.49,
       "store": "Aldi Nord"
     }
