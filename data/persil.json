@@ -8,45 +8,49 @@
   "photo": {
     "url": "https://i.otto.de/i/otto/88c60fe9-3fa5-558e-8b39-088df03a89e8?h=1040&w=1102&sm=clamp&upscale=true&fmt=auto&qlt=40&unsharp=0,1,0.6,7"
   },
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-27",
   "status": "kein_treffer",
-  "summary": "Kein bestätigtes Angebot. Rossmann wirbt mit 20 % auf Persil, ob Megaperls dazugehören, ist offen.",
+  "summary": "Kein bestätigter Treffer. budni gibt ab 28.12. mit App-Coupon 20 % auf Persil-Produkte (rechnerisch 5,11 € für 16 WL), Megaperls sind dabei nicht ausdrücklich genannt. dm war nicht lesbar.",
   "offers": [
     {
-      "store": "Rossmann, 20 % Rabatt",
-      "pack": "16 WL für rechnerisch 5,11 €",
-      "value": 0.32,
-      "from": "2026-12-14",
-      "to": "2026-12-25",
-      "confirmed": false
+      "store": "Lidl",
+      "pack": "Persil Waschmittel für 16,99 €",
+      "value": 0.29,
+      "from": "2026-12-28",
+      "to": "2027-01-02",
+      "confirmed": false,
+      "note": "je nach Sorte 0,22 bis 0,29 € pro WL; Sorte und Gültigkeit in Berlin nicht bestätigt"
     },
     {
-      "store": "dm",
-      "pack": "23 WL für 8,95 €",
-      "value": 0.39,
-      "confirmed": true,
-      "regular": true
+      "store": "budni",
+      "pack": "16 WL für rechnerisch 5,11 €",
+      "value": 0.32,
+      "from": "2026-12-28",
+      "to": "2027-01-02",
+      "confirmed": false,
+      "app": true,
+      "note": "ohne App 6,39 € (Stand 24.12.); berechnet: 20 % App-Coupon auf Persil-Produkte"
     },
     {
       "store": "Rossmann",
       "pack": "16 WL für 6,39 €",
       "value": 0.4,
-      "confirmed": true,
-      "regular": true
+      "regular": true,
+      "confirmed": true
     }
   ],
   "sources": [
     {
-      "title": "kaufDA",
-      "url": "https://www.kaufda.de/Berlin/Angebote/Persil"
+      "title": "aktionspreis.de (budni-Coupon)",
+      "url": "https://www.aktionspreis.de/angebote/rossmann/persil-megaperls-1-04kg"
+    },
+    {
+      "title": "meinprospekt (Lidl)",
+      "url": "https://www.meinprospekt.de/angebote/waschmittel"
     },
     {
       "title": "Rossmann",
-      "url": "https://www.rossmann.de/de/marken/persil/c/online-dachmarke_4455591"
-    },
-    {
-      "title": "dm",
-      "url": "https://www.dm.de/p/d/1460524/persil-vollwaschmittel-megaperls-universal-excellence"
+      "url": "https://www.rossmann.de/de/haushalt-persil-universalwaschmittel-megaperls-16-wl/p/4015200035000"
     }
   ],
   "runs": [
@@ -54,6 +58,11 @@
       "date": "2026-12-24",
       "best": 0.39,
       "store": "dm"
+    },
+    {
+      "date": "2026-12-27",
+      "best": 0.4,
+      "store": "Rossmann"
     }
   ],
   "markets": [
