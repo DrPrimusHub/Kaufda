@@ -8,26 +8,36 @@
   "photo": {
     "url": "https://www.aktionspreis.de/produkt_bilder/gerolsteiner-kasten-12-x-1l.webp"
   },
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-27",
   "status": "kein_treffer",
-  "summary": "Kein Kasten unter der Grenze. REWE ist mit 8,49 € je Kasten am günstigsten. Bei Lidl, Aldi Nord, Penny und Norma war kein Kasten zu finden.",
+  "summary": "Kein Kasten unter der Grenze gefunden. Am günstigsten sind ab 28.12. EDEKA, E center und trinkgut mit 5,99 € für 12 × 0,75 l (0,666 € pro Liter).",
   "offers": [
     {
-      "store": "REWE",
-      "pack": "Kasten 12 × 1 l für 8,49 €",
-      "value": 0.708,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
-      "confirmed": true
+      "store": "EDEKA",
+      "pack": "Kasten 12 × 0,75 l für 5,99 €",
+      "value": 0.666,
+      "from": "2026-12-28",
+      "to": "2027-01-02",
+      "confirmed": false,
+      "note": "Sorte Medium nicht ausdrücklich genannt (Sprudel und weitere Sorten)"
     },
     {
-      "store": "Kaufland",
-      "pack": "6 × 1 l für 5,79 €",
-      "value": 0.965,
-      "from": "2026-12-21",
-      "to": "2026-12-24",
+      "store": "E center",
+      "pack": "Kasten 12 × 0,75 l für 5,99 €",
+      "value": 0.666,
+      "from": "2026-12-28",
+      "to": "2027-01-02",
       "confirmed": false,
-      "note": "Sorte Medium nicht genannt"
+      "note": "Sorte Medium nicht ausdrücklich genannt"
+    },
+    {
+      "store": "trinkgut",
+      "pack": "Kasten 12 × 0,75 l für 5,99 €",
+      "value": 0.666,
+      "from": "2026-12-28",
+      "to": "2027-01-01",
+      "confirmed": false,
+      "note": "Sorte Medium nicht ausdrücklich genannt (versch. Sorten), Preis je nach Markt"
     },
     {
       "store": "Getränkeland",
@@ -35,22 +45,45 @@
       "value": 0.791,
       "to": "2027-01-02",
       "confirmed": false,
-      "note": "Sorte Medium nicht genannt",
-      "url": "https://www.aktionspreis.de/angebote/gerolsteiner-kasten-12-x-1l"
+      "note": "Sorte Medium nicht ausdrücklich genannt (versch. Sorten)"
+    },
+    {
+      "store": "Kaufland",
+      "pack": "Kasten 12 × 1 l für 9,99 €",
+      "value": 0.833,
+      "confirmed": false,
+      "note": "Sorte Medium nicht ausdrücklich genannt, Gebinde aus Literpreis abgeleitet, Gültigkeit unklar"
+    },
+    {
+      "store": "Getränkeland",
+      "pack": "Kasten 12 × 0,75 l für 8,99 €",
+      "value": 0.999,
+      "from": "2026-12-21",
+      "to": "2027-01-02",
+      "confirmed": false,
+      "note": "Sorte Medium nicht ausdrücklich genannt"
     }
   ],
   "sources": [
     {
-      "title": "kaufDA",
-      "url": "https://www.kaufda.de/Berlin/Angebote/Gerolsteiner"
+      "title": "marktguru: Gerolsteiner bei EDEKA",
+      "url": "https://www.marktguru.de/rb/edeka/gerolsteiner"
     },
     {
-      "title": "marktguru",
-      "url": "https://www.marktguru.de/b/gerolsteiner"
+      "title": "kaufDA: Wasser",
+      "url": "https://www.kaufda.de/Angebote/Wasser"
     },
     {
-      "title": "Aktionspreis",
-      "url": "https://www.aktionspreis.de/angebote/gerolsteiner-kasten-12-x-1l"
+      "title": "trinkgut",
+      "url": "https://www.trinkgut.de/aktuelle-angebote/gerolsteiner-mineralwasser"
+    },
+    {
+      "title": "Aktionspreis Berlin",
+      "url": "https://www.aktionspreis.de/angebote/gerolsteiner-kasten-12-x-1l/berlin"
+    },
+    {
+      "title": "Prospektangebote",
+      "url": "https://www.prospektangebote.de/angebote/gerolsteiner"
     }
   ],
   "runs": [
